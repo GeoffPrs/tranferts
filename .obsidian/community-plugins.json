@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "plugins": [
+    "obsidian-dataview"
+  ],
+  "installedVersions": {
+    "obsidian-dataview": "0.5.67"
+  }
+}

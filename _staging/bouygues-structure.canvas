@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "9e705bfa22e8ea7a",
+      "type": "text",
+      "x": 550,
+      "y": 20,
+      "width": 500,
+      "height": 130,
+      "color": "4",
+      "text": "# 🏢 Bouygues SA\n\nGroupe diversifié français coté | CA consolidé ~57,1 Md€ | >192 000 collaborateurs\nDG: Olivier Roussat | Président CA: Martin Bouygues\nRating: Moody's A3 stable / S&P A– stable"
+    },
+    {
+      "id": "g-const",
+      "type": "group",
+      "x": 30,
+      "y": 230,
+      "width": 520,
+      "height": 430,
+      "label": "Division Construction — 49% du CA Groupe | Pascal Minault (DGA)",
+      "color": "1",
+      "backgroundStyle": "cover"
+    },
+    {
+      "id": "b4b922207c6718f4",
+      "type": "text",
+      "x": 70,
+      "y": 270,
+      "width": 440,
+      "height": 110,
+      "color": "1",
+      "text": "## Colas\n\nCA: **16,0 Md€** | ROCA: 586 M€ (3,7%)\n>50 pays | ~61 600 coll. | 60% CA à l'international\nDG: **Pierre Vanstoflegatte**"
+    },
+    {
+      "id": "2dec344f64f98597",
+      "type": "text",
+      "x": 70,
+      "y": 400,
+      "width": 440,
+      "height": 110,
+      "color": "1",
+      "text": "## Bouygues Construction\n\nCA: **10,6 Md€** | ROCA: 376 M€ (3,5%)\n~50 pays | ~34 500 coll. | 60% CA à l'international\nDG: **Pierre-Éric Saint-André**"
+    },
+    {
+      "id": "a8819d04773dbc9a",
+      "type": "text",
+      "x": 70,
+      "y": 530,
+      "width": 440,
+      "height": 100,
+      "color": "1",
+      "text": "## Bouygues Immobilier\n\nCA: **1,4 Md€** | ROCA: 20 M€ (1,4%)\n32 agences France | ~970 coll. | Carnet: 0,8 Md€\nDG: **Emmanuel Desmaizières**"
+    },
+    {
+      "id": "g-energy",
+      "type": "group",
+      "x": 600,
+      "y": 230,
+      "width": 480,
+      "height": 320,
+      "label": "Énergies & Services — 33% du CA Groupe",
+      "color": "2",
+      "backgroundStyle": "cover"
+    },
+    {
+      "id": "842a8fad7073b224",
+      "type": "text",
+      "x": 630,
+      "y": 270,
+      "width": 410,
+      "height": 130,
+      "color": "2",
+      "text": "## Equans\n\nCA: **18,7 Md€** | ROCA: 820 M€ (4,4%)\n20 pays | ~80 200 coll. | >65% CA à l'international\nPrésident: **Jérôme Stubler**"
+    },
+    {
+      "id": "70e239d05859dd9b",
+      "type": "text",
+      "x": 630,
+      "y": 420,
+      "width": 410,
+      "height": 90,
+      "color": "2",
+      "text": "### → Amarillo (Espagne)\n\nFiliale multi-services techniques mobiles\nLancée 2025 — expansion internationale"
+    },
+    {
+      "id": "g-telecom",
+      "type": "group",
+      "x": 1130,
+      "y": 230,
+      "width": 400,
+      "height": 220,
+      "label": "Télécoms — 14% du CA Groupe",
+      "color": "3",
+      "backgroundStyle": "cover"
+    },
+    {
+      "id": "091b02bff8ab6a13",
+      "type": "text",
+      "x": 1150,
+      "y": 270,
+      "width": 350,
+      "height": 150,
+      "color": "3",
+      "text": "## Bouygues Telecom\n\nCA: **8,1 Md€** | ROCA: 674 M€ (8,3%)\n24 M clients | ~10 700 coll.\nDG: **Benoît Torloting**\nSupervision: Edward Bouygues (DG délégué)"
+    },
+    {
+      "id": "g-media",
+      "type": "group",
+      "x": 1580,
+      "y": 230,
+      "width": 380,
+      "height": 220,
+      "label": "Médias — 4% du CA Groupe",
+      "color": "6",
+      "backgroundStyle": "cover"
+    },
+    {
+      "id": "2d0b000468d3d98d",
+      "type": "text",
+      "x": 1600,
+      "y": 270,
+      "width": 330,
+      "height": 150,
+      "color": "6",
+      "text": "## TF1\n\nCA: **2,3 Md€** | ROCA: 252 M€ (11,0%)\n~3 600 coll. | 30,9% part d'audience (25-49)\nPDG: **Rodolphe Belmer**"
+    },
+    {
+      "id": "7849028059923d04",
+      "type": "text",
+      "x": 100,
+      "y": 720,
+      "width": 1800,
+      "height": 120,
+      "color": "5",
+      "text": "## Chiffres Clés Groupe 2025\n\n**CA total:** ~57,1 Md€ | **Dette nette:** 4 204 M€ | **Capitaux propres:** 14 851 M€ | **Dividendes versés:** 865 M€ | **Effectifs:** >192 100 dans ~80 pays\n**Gouvernance:** Conseil d'administration — Martin Bouygues (Président) | COMEX — Olivier Roussat (DG)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-sa-colas",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "b4b922207c6718f4",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "Filiale 100%",
+      "color": "1"
+    },
+    {
+      "id": "edge-sa-bc",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "2dec344f64f98597",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "edge-sa-bi",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "a8819d04773dbc9a",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "edge-sa-equans",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "842a8fad7073b224",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "Filiale 100%",
+      "color": "2"
+    },
+    {
+      "id": "edge-equans-amarillo",
+      "fromNode": "842a8fad7073b224",
+      "fromSide": "bottom",
+      "toNode": "70e239d05859dd9b",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "Filiale (2025)",
+      "color": "2"
+    },
+    {
+      "id": "edge-sa-bt",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "091b02bff8ab6a13",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "Filiale 100%",
+      "color": "3"
+    },
+    {
+      "id": "edge-sa-tf1",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "2d0b000468d3d98d",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "Filiale 100%",
+      "color": "6"
+    },
+    {
+      "id": "edge-sa-summary",
+      "fromNode": "9e705bfa22e8ea7a",
+      "fromSide": "bottom",
+      "toNode": "7849028059923d04",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "5",
+      "label": "Synthèse groupe"
+    }
+  ]
+}

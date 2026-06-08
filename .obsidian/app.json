@@ -1,0 +1,17 @@
+{
+  "attachmentFolderPath": "raw/assets",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "newLinkFormat": "shortest",
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": false
+  },
+  "spellcheck": true,
+  "spellcheckLanguages": ["fr", "en"],
+  "showFrontmatter": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "defaultViewMode": "source"
+}
